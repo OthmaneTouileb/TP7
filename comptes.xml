@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<comptes>
+<compte>
+    <dateCreation>2025-10-27T00:00:00+01:00</dateCreation>
+    <id>1</id>
+    <solde>208.70577876287655</solde>
+    <type>EPARGNE</type>
+</compte>
+<compte>
+    <dateCreation>2025-10-27T00:00:00+01:00</dateCreation>
+    <id>2</id>
+    <solde>6012.90956165737</solde>
+    <type>COURANT</type>
+</compte>
+<compte>
+    <dateCreation>2025-10-27T00:00:00+01:00</dateCreation>
+    <id>3</id>
+    <solde>8425.879693473844</solde>
+    <type>EPARGNE</type>
+</compte>
+</comptes>
